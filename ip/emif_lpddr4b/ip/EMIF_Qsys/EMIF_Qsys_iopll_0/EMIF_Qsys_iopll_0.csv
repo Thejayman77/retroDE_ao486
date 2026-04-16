@@ -1,0 +1,18 @@
+# system info EMIF_Qsys_iopll_0 on 2026.04.08.11:54:29
+system_info:
+name,value
+DEVICE,A5EB013BB23BE4SCS
+DEVICE_FAMILY,Agilex 5
+GENERATION_ID,0
+#
+#
+# Files generated for EMIF_Qsys_iopll_0 on 2026.04.08.11:54:29
+files:
+filepath,kind,attributes,module,is_top
+sim/EMIF_Qsys_iopll_0.v,VERILOG,CONTAINS_INLINE_CONFIGURATION,EMIF_Qsys_iopll_0,true
+altera_iopll_2110/sim/EMIF_Qsys_iopll_0_altera_iopll_2110_c5x23aa.vo,VERILOG,,EMIF_Qsys_iopll_0_altera_iopll_2110_c5x23aa,false
+#
+# Map from instance-path to kind of module
+instances:
+instancePath,module
+EMIF_Qsys_iopll_0.iopll_0,EMIF_Qsys_iopll_0_altera_iopll_2110_c5x23aa

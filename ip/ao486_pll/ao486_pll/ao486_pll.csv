@@ -1,0 +1,18 @@
+# system info ao486_pll on 2026.04.08.11:54:24
+system_info:
+name,value
+DEVICE,A5EB013BB23BE4SCS
+DEVICE_FAMILY,Agilex 5
+GENERATION_ID,0
+#
+#
+# Files generated for ao486_pll on 2026.04.08.11:54:24
+files:
+filepath,kind,attributes,module,is_top
+sim/ao486_pll.v,VERILOG,CONTAINS_INLINE_CONFIGURATION,ao486_pll,true
+altera_iopll_2110/sim/ao486_pll_altera_iopll_2110_wuwr4ua.vo,VERILOG,,ao486_pll_altera_iopll_2110_wuwr4ua,false
+#
+# Map from instance-path to kind of module
+instances:
+instancePath,module
+ao486_pll.iopll_0,ao486_pll_altera_iopll_2110_wuwr4ua

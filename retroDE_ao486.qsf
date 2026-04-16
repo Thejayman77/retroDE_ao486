@@ -1,0 +1,784 @@
+#============================================================
+# RetroDE ao486 - Quartus Settings File
+# DE25-Nano Rev B (Agilex 5)
+#============================================================
+
+set_global_assignment -name FAMILY "Agilex 5"
+set_global_assignment -name DEVICE A5EB013BB23BE4SCS
+set_global_assignment -name TOP_LEVEL_ENTITY retroDE_ao486
+set_global_assignment -name DEVICE_FILTER_PACKAGE VPBGA
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION "25.3.1 SP1.02"
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "12:45:00  MARCH 13, 2026"
+
+#============================================================
+# CLOCK
+#============================================================
+set_instance_assignment -name IO_STANDARD "1.1-V" -to CLOCK0_50 -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to CLOCK1_50 -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to CLOCK2_50 -entity retroDE_ao486
+set_location_assignment PIN_DJ35 -to CLOCK0_50
+set_location_assignment PIN_V16 -to CLOCK1_50
+set_location_assignment PIN_BF23 -to CLOCK2_50
+
+#============================================================
+# KEY
+#============================================================
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to KEY[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to KEY[1] -entity retroDE_ao486
+set_location_assignment PIN_C8 -to KEY[0]
+set_location_assignment PIN_C11 -to KEY[1]
+
+#============================================================
+# SW
+#============================================================
+set_instance_assignment -name IO_STANDARD "1.1-V" -to SW[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V" -to SW[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V" -to SW[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V" -to SW[3] -entity retroDE_ao486
+set_location_assignment PIN_DK24 -to SW[0]
+set_location_assignment PIN_DD24 -to SW[1]
+set_location_assignment PIN_DD27 -to SW[2]
+set_location_assignment PIN_DF27 -to SW[3]
+
+#============================================================
+# LED
+#============================================================
+set_instance_assignment -name IO_STANDARD "1.1-V" -to LED[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V" -to LED[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V" -to LED[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V" -to LED[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V" -to LED[4] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V" -to LED[5] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V" -to LED[6] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V" -to LED[7] -entity retroDE_ao486
+set_location_assignment PIN_DF35 -to LED[0]
+set_location_assignment PIN_DJ32 -to LED[1]
+set_location_assignment PIN_DN22 -to LED[2]
+set_location_assignment PIN_DP23 -to LED[3]
+set_location_assignment PIN_DN25 -to LED[4]
+set_location_assignment PIN_DP25 -to LED[5]
+set_location_assignment PIN_DJ27 -to LED[6]
+set_location_assignment PIN_DP30 -to LED[7]
+
+#============================================================
+# LPDDR4A (HPS Memory)
+#============================================================
+set_instance_assignment -name IO_STANDARD "1.1-V TRUE DIFFERENTIAL SIGNALING" -to LPDDR4A_REFCLK_p -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_CS_n -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_CA[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_CA[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_CA[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_CA[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_CA[4] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_CA[5] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4A_CK -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_CKE -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4A_CK_n -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DM[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DM[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DM[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DM[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[4] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[5] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[6] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[7] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[8] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[9] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[10] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[11] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[12] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[13] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[14] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[15] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[16] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[17] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[18] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[19] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[20] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[21] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[22] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[23] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[24] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[25] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[26] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[27] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[28] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[29] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[30] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_DQ[31] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4A_DQS[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4A_DQS[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4A_DQS[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4A_DQS[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4A_DQS_n[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4A_DQS_n[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4A_DQS_n[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4A_DQS_n[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4A_RESET_n -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V" -to LPDDR4A_RZQ -entity retroDE_ao486
+set_location_assignment PIN_B55 -to LPDDR4A_REFCLK_p
+set_location_assignment PIN_B58 -to LPDDR4A_CS_n
+set_location_assignment PIN_B66 -to LPDDR4A_CA[0]
+set_location_assignment PIN_A68 -to LPDDR4A_CA[1]
+set_location_assignment PIN_B68 -to LPDDR4A_CA[2]
+set_location_assignment PIN_A70 -to LPDDR4A_CA[3]
+set_location_assignment PIN_B63 -to LPDDR4A_CA[4]
+set_location_assignment PIN_A66 -to LPDDR4A_CA[5]
+set_location_assignment PIN_J42 -to LPDDR4A_CK
+set_location_assignment PIN_A61 -to LPDDR4A_CKE
+set_location_assignment PIN_G42 -to LPDDR4A_CK_n
+set_location_assignment PIN_J59 -to LPDDR4A_DM[0]
+set_location_assignment PIN_T59 -to LPDDR4A_DM[1]
+set_location_assignment PIN_J27 -to LPDDR4A_DM[2]
+set_location_assignment PIN_A25 -to LPDDR4A_DM[3]
+set_location_assignment PIN_T62 -to LPDDR4A_DQ[0]
+set_location_assignment PIN_T56 -to LPDDR4A_DQ[1]
+set_location_assignment PIN_G56 -to LPDDR4A_DQ[2]
+set_location_assignment PIN_E56 -to LPDDR4A_DQ[3]
+set_location_assignment PIN_G65 -to LPDDR4A_DQ[4]
+set_location_assignment PIN_J65 -to LPDDR4A_DQ[5]
+set_location_assignment PIN_M56 -to LPDDR4A_DQ[6]
+set_location_assignment PIN_M62 -to LPDDR4A_DQ[7]
+set_location_assignment PIN_W62 -to LPDDR4A_DQ[8]
+set_location_assignment PIN_M65 -to LPDDR4A_DQ[9]
+set_location_assignment PIN_M51 -to LPDDR4A_DQ[10]
+set_location_assignment PIN_T51 -to LPDDR4A_DQ[11]
+set_location_assignment PIN_AB48 -to LPDDR4A_DQ[12]
+set_location_assignment PIN_W48 -to LPDDR4A_DQ[13]
+set_location_assignment PIN_T65 -to LPDDR4A_DQ[14]
+set_location_assignment PIN_AB62 -to LPDDR4A_DQ[15]
+set_location_assignment PIN_G24 -to LPDDR4A_DQ[16]
+set_location_assignment PIN_E24 -to LPDDR4A_DQ[17]
+set_location_assignment PIN_J35 -to LPDDR4A_DQ[18]
+set_location_assignment PIN_T32 -to LPDDR4A_DQ[19]
+set_location_assignment PIN_M32 -to LPDDR4A_DQ[20]
+set_location_assignment PIN_T24 -to LPDDR4A_DQ[21]
+set_location_assignment PIN_G35 -to LPDDR4A_DQ[22]
+set_location_assignment PIN_M24 -to LPDDR4A_DQ[23]
+set_location_assignment PIN_A22 -to LPDDR4A_DQ[24]
+set_location_assignment PIN_A23 -to LPDDR4A_DQ[25]
+set_location_assignment PIN_A33 -to LPDDR4A_DQ[26]
+set_location_assignment PIN_B33 -to LPDDR4A_DQ[27]
+set_location_assignment PIN_B30 -to LPDDR4A_DQ[28]
+set_location_assignment PIN_A36 -to LPDDR4A_DQ[29]
+set_location_assignment PIN_A20 -to LPDDR4A_DQ[30]
+set_location_assignment PIN_B22 -to LPDDR4A_DQ[31]
+set_location_assignment PIN_G62 -to LPDDR4A_DQS[0]
+set_location_assignment PIN_AB56 -to LPDDR4A_DQS[1]
+set_location_assignment PIN_G32 -to LPDDR4A_DQS[2]
+set_location_assignment PIN_B28 -to LPDDR4A_DQS[3]
+set_location_assignment PIN_E62 -to LPDDR4A_DQS_n[0]
+set_location_assignment PIN_W56 -to LPDDR4A_DQS_n[1]
+set_location_assignment PIN_E32 -to LPDDR4A_DQS_n[2]
+set_location_assignment PIN_A30 -to LPDDR4A_DQS_n[3]
+set_location_assignment PIN_M48 -to LPDDR4A_RESET_n
+set_location_assignment PIN_T48 -to LPDDR4A_RZQ
+
+#============================================================
+# LPDDR4B (FPGA-only Memory)
+#============================================================
+set_instance_assignment -name IO_STANDARD "1.1-V TRUE DIFFERENTIAL SIGNALING" -to LPDDR4B_REFCLK_p -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_CS_n -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_CA[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_CA[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_CA[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_CA[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_CA[4] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_CA[5] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4B_CK -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_CKE -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4B_CK_n -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DM[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DM[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DM[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DM[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[4] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[5] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[6] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[7] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[8] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[9] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[10] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[11] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[12] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[13] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[14] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[15] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[16] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[17] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[18] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[19] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[20] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[21] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[22] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[23] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[24] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[25] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[26] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[27] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[28] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[29] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[30] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_DQ[31] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4B_DQS[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4B_DQS[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4B_DQS[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4B_DQS[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4B_DQS_n[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4B_DQS_n[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4B_DQS_n[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "DIFFERENTIAL 1.1-V LVSTL" -to LPDDR4B_DQS_n[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V LVSTL" -to LPDDR4B_RESET_n -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V" -to LPDDR4B_RZQ -entity retroDE_ao486
+set_location_assignment PIN_DK39 -to LPDDR4B_REFCLK_p
+set_location_assignment PIN_DD42 -to LPDDR4B_CS_n
+set_location_assignment PIN_DJ51 -to LPDDR4B_CA[0]
+set_location_assignment PIN_DF51 -to LPDDR4B_CA[1]
+set_location_assignment PIN_DD51 -to LPDDR4B_CA[2]
+set_location_assignment PIN_DD48 -to LPDDR4B_CA[3]
+set_location_assignment PIN_DK48 -to LPDDR4B_CA[4]
+set_location_assignment PIN_DJ48 -to LPDDR4B_CA[5]
+set_location_assignment PIN_DP47 -to LPDDR4B_CK
+set_location_assignment PIN_DJ42 -to LPDDR4B_CKE
+set_location_assignment PIN_DN45 -to LPDDR4B_CK_n
+set_location_assignment PIN_DJ59 -to LPDDR4B_DM[0]
+set_location_assignment PIN_DP66 -to LPDDR4B_DM[1]
+set_location_assignment PIN_DP10 -to LPDDR4B_DM[2]
+set_location_assignment PIN_DJ12 -to LPDDR4B_DM[3]
+set_location_assignment PIN_DJ65 -to LPDDR4B_DQ[0]
+set_location_assignment PIN_DF65 -to LPDDR4B_DQ[1]
+set_location_assignment PIN_DD59 -to LPDDR4B_DQ[2]
+set_location_assignment PIN_DJ56 -to LPDDR4B_DQ[3]
+set_location_assignment PIN_DD56 -to LPDDR4B_DQ[4]
+set_location_assignment PIN_DK56 -to LPDDR4B_DQ[5]
+set_location_assignment PIN_DD65 -to LPDDR4B_DQ[6]
+set_location_assignment PIN_DD62 -to LPDDR4B_DQ[7]
+set_location_assignment PIN_DN73 -to LPDDR4B_DQ[8]
+set_location_assignment PIN_DN74 -to LPDDR4B_DQ[9]
+set_location_assignment PIN_DP60 -to LPDDR4B_DQ[10]
+set_location_assignment PIN_DN58 -to LPDDR4B_DQ[11]
+set_location_assignment PIN_DN61 -to LPDDR4B_DQ[12]
+set_location_assignment PIN_DP61 -to LPDDR4B_DQ[13]
+set_location_assignment PIN_DN68 -to LPDDR4B_DQ[14]
+set_location_assignment PIN_DP70 -to LPDDR4B_DQ[15]
+set_location_assignment PIN_DN10 -to LPDDR4B_DQ[16]
+set_location_assignment PIN_DN17 -to LPDDR4B_DQ[17]
+set_location_assignment PIN_DP20 -to LPDDR4B_DQ[18]
+set_location_assignment PIN_DN20 -to LPDDR4B_DQ[19]
+set_location_assignment PIN_DP7 -to LPDDR4B_DQ[20]
+set_location_assignment PIN_DP22 -to LPDDR4B_DQ[21]
+set_location_assignment PIN_DN3 -to LPDDR4B_DQ[22]
+set_location_assignment PIN_DN7 -to LPDDR4B_DQ[23]
+set_location_assignment PIN_DD9 -to LPDDR4B_DQ[24]
+set_location_assignment PIN_DD12 -to LPDDR4B_DQ[25]
+set_location_assignment PIN_DJ21 -to LPDDR4B_DQ[26]
+set_location_assignment PIN_DD21 -to LPDDR4B_DQ[27]
+set_location_assignment PIN_DF21 -to LPDDR4B_DQ[28]
+set_location_assignment PIN_DD18 -to LPDDR4B_DQ[29]
+set_location_assignment PIN_DJ9 -to LPDDR4B_DQ[30]
+set_location_assignment PIN_DK9 -to LPDDR4B_DQ[31]
+set_location_assignment PIN_DK62 -to LPDDR4B_DQS[0]
+set_location_assignment PIN_DP68 -to LPDDR4B_DQS[1]
+set_location_assignment PIN_DP15 -to LPDDR4B_DQS[2]
+set_location_assignment PIN_DK18 -to LPDDR4B_DQS[3]
+set_location_assignment PIN_DJ62 -to LPDDR4B_DQS_n[0]
+set_location_assignment PIN_DN66 -to LPDDR4B_DQS_n[1]
+set_location_assignment PIN_DN15 -to LPDDR4B_DQS_n[2]
+set_location_assignment PIN_DJ18 -to LPDDR4B_DQS_n[3]
+set_location_assignment PIN_DN55 -to LPDDR4B_RESET_n
+set_location_assignment PIN_DP58 -to LPDDR4B_RZQ
+
+#============================================================
+# HDMI
+#============================================================
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_LRCLK -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_MCLK -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_SCLK -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.1-V" -to HDMI_TX_CLK -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_HS -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_VS -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[4] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[5] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[6] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[7] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[8] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[9] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[10] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[11] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[12] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[13] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[14] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[15] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[16] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[17] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[18] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[19] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[20] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[21] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[22] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_D[23] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_DE -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_I2C_SCL -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_I2C_SDA -entity retroDE_ao486
+# Open-drain I2C: enable FPGA internal weak pull-ups on both lines.
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to HDMI_I2C_SCL -entity retroDE_ao486
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to HDMI_I2C_SDA -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_TX_INT -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to HDMI_I2S -entity retroDE_ao486
+set_location_assignment PIN_BR6 -to HDMI_LRCLK
+set_location_assignment PIN_CF1 -to HDMI_MCLK
+set_location_assignment PIN_BW1 -to HDMI_SCLK
+set_location_assignment PIN_DJ24 -to HDMI_TX_CLK
+set_location_assignment PIN_BR11 -to HDMI_TX_HS
+set_location_assignment PIN_BR14 -to HDMI_TX_VS
+set_location_assignment PIN_AV19 -to HDMI_TX_D[0]
+set_location_assignment PIN_AT11 -to HDMI_TX_D[1]
+set_location_assignment PIN_BE11 -to HDMI_TX_D[2]
+set_location_assignment PIN_AV14 -to HDMI_TX_D[3]
+set_location_assignment PIN_AT19 -to HDMI_TX_D[4]
+set_location_assignment PIN_AT14 -to HDMI_TX_D[5]
+set_location_assignment PIN_AV16 -to HDMI_TX_D[6]
+set_location_assignment PIN_AV11 -to HDMI_TX_D[7]
+set_location_assignment PIN_BH11 -to HDMI_TX_D[8]
+set_location_assignment PIN_BE14 -to HDMI_TX_D[9]
+set_location_assignment PIN_BE19 -to HDMI_TX_D[10]
+set_location_assignment PIN_BH14 -to HDMI_TX_D[11]
+set_location_assignment PIN_BV6 -to HDMI_TX_D[12]
+set_location_assignment PIN_BJ23 -to HDMI_TX_D[13]
+set_location_assignment PIN_BV4 -to HDMI_TX_D[14]
+set_location_assignment PIN_BU23 -to HDMI_TX_D[15]
+set_location_assignment PIN_BH16 -to HDMI_TX_D[16]
+set_location_assignment PIN_DA1 -to HDMI_TX_D[17]
+set_location_assignment PIN_BH19 -to HDMI_TX_D[18]
+set_location_assignment PIN_CP2 -to HDMI_TX_D[19]
+set_location_assignment PIN_CM1 -to HDMI_TX_D[20]
+set_location_assignment PIN_DA2 -to HDMI_TX_D[21]
+set_location_assignment PIN_CP1 -to HDMI_TX_D[22]
+set_location_assignment PIN_CU2 -to HDMI_TX_D[23]
+set_location_assignment PIN_CJ2 -to HDMI_TX_DE
+set_location_assignment PIN_BT1 -to HDMI_I2C_SCL
+set_location_assignment PIN_BW2 -to HDMI_I2C_SDA
+set_location_assignment PIN_CF2 -to HDMI_TX_INT
+set_location_assignment PIN_CB2 -to HDMI_I2S
+
+#============================================================
+# HPS
+#============================================================
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_CLK_25 -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_ENET_MDC -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_ENET_MDIO -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_ENET_RX_CLK -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_ENET_RX_CTL -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_ENET_RX_DATA[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_ENET_RX_DATA[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_ENET_RX_DATA[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_ENET_RX_DATA[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_ENET_TX_CLK -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_ENET_TX_CTL -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_ENET_TX_DATA[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_ENET_TX_DATA[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_ENET_TX_DATA[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_ENET_TX_DATA[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_GSENSOR_I2C_EN -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_GSENSOR_INT -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_I2C_SCL -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_I2C_SDA -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_KEY -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_LED -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_SD_CLK -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_SD_CMD -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_SD_DATA[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_SD_DATA[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_SD_DATA[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_SD_DATA[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_UART_RX -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_UART_TX -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_USB_CLK -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_USB_DATA[0] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_USB_DATA[1] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_USB_DATA[2] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_USB_DATA[3] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_USB_DATA[4] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_USB_DATA[5] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_USB_DATA[6] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_USB_DATA[7] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_USB_DIR -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_USB_NXT -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V" -to HPS_USB_STP -entity retroDE_ao486
+set_location_assignment PIN_AN67 -to HPS_CLK_25
+set_location_assignment PIN_D71 -to HPS_ENET_MDC
+set_location_assignment PIN_C74 -to HPS_ENET_MDIO
+set_location_assignment PIN_BL75 -to HPS_ENET_RX_CLK
+set_location_assignment PIN_AP74 -to HPS_ENET_RX_CTL
+set_location_assignment PIN_BD74 -to HPS_ENET_RX_DATA[0]
+set_location_assignment PIN_AN71 -to HPS_ENET_RX_DATA[1]
+set_location_assignment PIN_AJ74 -to HPS_ENET_RX_DATA[2]
+set_location_assignment PIN_AJ75 -to HPS_ENET_RX_DATA[3]
+set_location_assignment PIN_BP75 -to HPS_ENET_TX_CLK
+set_location_assignment PIN_BL74 -to HPS_ENET_TX_CTL
+set_location_assignment PIN_BG74 -to HPS_ENET_TX_DATA[0]
+set_location_assignment PIN_AP75 -to HPS_ENET_TX_DATA[1]
+set_location_assignment PIN_BD75 -to HPS_ENET_TX_DATA[2]
+set_location_assignment PIN_AM74 -to HPS_ENET_TX_DATA[3]
+set_location_assignment PIN_P75 -to HPS_GSENSOR_I2C_EN
+set_location_assignment PIN_Y75 -to HPS_GSENSOR_INT
+set_location_assignment PIN_N72 -to HPS_I2C_SCL
+set_location_assignment PIN_L75 -to HPS_I2C_SDA
+set_location_assignment PIN_F75 -to HPS_KEY
+set_location_assignment PIN_AD71 -to HPS_LED
+set_location_assignment PIN_AC74 -to HPS_SD_CLK
+set_location_assignment PIN_AK69 -to HPS_SD_CMD
+set_location_assignment PIN_AF75 -to HPS_SD_DATA[0]
+set_location_assignment PIN_AC75 -to HPS_SD_DATA[1]
+set_location_assignment PIN_AN64 -to HPS_SD_DATA[2]
+set_location_assignment PIN_Y74 -to HPS_SD_DATA[3]
+set_location_assignment PIN_AD72 -to HPS_UART_RX
+set_location_assignment PIN_N71 -to HPS_UART_TX
+set_location_assignment PIN_BC64 -to HPS_USB_CLK
+set_location_assignment PIN_AN72 -to HPS_USB_DATA[0]
+set_location_assignment PIN_AY69 -to HPS_USB_DATA[1]
+set_location_assignment PIN_BC71 -to HPS_USB_DATA[2]
+set_location_assignment PIN_AU74 -to HPS_USB_DATA[3]
+set_location_assignment PIN_AY71 -to HPS_USB_DATA[4]
+set_location_assignment PIN_AU75 -to HPS_USB_DATA[5]
+set_location_assignment PIN_BC72 -to HPS_USB_DATA[6]
+set_location_assignment PIN_BP74 -to HPS_USB_DATA[7]
+set_location_assignment PIN_AY67 -to HPS_USB_DIR
+set_location_assignment PIN_BA75 -to HPS_USB_NXT
+set_location_assignment PIN_BC67 -to HPS_USB_STP
+
+#============================================================
+# FAN
+#============================================================
+set_instance_assignment -name IO_STANDARD "1.1-V" -to FAN_ALERT_n -entity retroDE_ao486
+set_location_assignment PIN_DK32 -to FAN_ALERT_n
+
+#============================================================
+# FPGA SDRAM (IS42VM16320G-6BLI) — not used in ao486 scaffold bring-up
+#============================================================
+set_location_assignment PIN_R11 -to DRAM_CLK
+set_location_assignment PIN_AE8 -to DRAM_CKE
+set_location_assignment PIN_AC1 -to DRAM_ADDR[0]
+set_location_assignment PIN_AH6 -to DRAM_ADDR[1]
+set_location_assignment PIN_AC2 -to DRAM_ADDR[2]
+set_location_assignment PIN_R8 -to DRAM_ADDR[3]
+set_location_assignment PIN_AE11 -to DRAM_ADDR[4]
+set_location_assignment PIN_AH14 -to DRAM_ADDR[5]
+set_location_assignment PIN_V4 -to DRAM_ADDR[6]
+set_location_assignment PIN_AG26 -to DRAM_ADDR[7]
+set_location_assignment PIN_AG23 -to DRAM_ADDR[8]
+set_location_assignment PIN_V11 -to DRAM_ADDR[9]
+set_location_assignment PIN_BE8 -to DRAM_ADDR[10]
+set_location_assignment PIN_R6 -to DRAM_ADDR[11]
+set_location_assignment PIN_AH11 -to DRAM_ADDR[12]
+set_location_assignment PIN_AT6 -to DRAM_BA[0]
+set_location_assignment PIN_AV4 -to DRAM_BA[1]
+set_location_assignment PIN_AU1 -to DRAM_DQ[0]
+set_location_assignment PIN_AJ1 -to DRAM_DQ[1]
+set_location_assignment PIN_BA1 -to DRAM_DQ[2]
+set_location_assignment PIN_AP1 -to DRAM_DQ[3]
+set_location_assignment PIN_AM2 -to DRAM_DQ[4]
+set_location_assignment PIN_BL1 -to DRAM_DQ[5]
+set_location_assignment PIN_AJ2 -to DRAM_DQ[6]
+set_location_assignment PIN_AP2 -to DRAM_DQ[7]
+set_location_assignment PIN_BH4 -to DRAM_DQ[8]
+set_location_assignment PIN_AH4 -to DRAM_DQ[9]
+set_location_assignment PIN_BH6 -to DRAM_DQ[10]
+set_location_assignment PIN_AU2 -to DRAM_DQ[11]
+set_location_assignment PIN_BE6 -to DRAM_DQ[12]
+set_location_assignment PIN_BD2 -to DRAM_DQ[13]
+set_location_assignment PIN_BG2 -to DRAM_DQ[14]
+set_location_assignment PIN_BL2 -to DRAM_DQ[15]
+set_location_assignment PIN_BD1 -to DRAM_LDQM
+set_location_assignment PIN_AT8 -to DRAM_UDQM
+set_location_assignment PIN_AF1 -to DRAM_CS_n[0]
+set_location_assignment PIN_AE14 -to DRAM_CS_n[1]
+set_location_assignment PIN_V6 -to DRAM_RAS_n
+set_location_assignment PIN_AE6 -to DRAM_CAS_n
+set_location_assignment PIN_AV6 -to DRAM_WE_n
+set_instance_assignment -name IO_STANDARD "1.8-V LVCMOS" -to DRAM_CLK -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V LVCMOS" -to DRAM_CKE -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V LVCMOS" -to DRAM_ADDR[*] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V LVCMOS" -to DRAM_BA[*] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V LVCMOS" -to DRAM_DQ[*] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V LVCMOS" -to DRAM_LDQM -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V LVCMOS" -to DRAM_UDQM -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V LVCMOS" -to DRAM_CS_n[*] -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V LVCMOS" -to DRAM_RAS_n -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V LVCMOS" -to DRAM_CAS_n -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "1.8-V LVCMOS" -to DRAM_WE_n -entity retroDE_ao486
+
+#============================================================
+# Configuration scheme/pin
+#============================================================
+set_global_assignment -name USE_CONF_DONE SDM_IO16
+set_global_assignment -name USE_HPS_COLD_RESET SDM_IO11
+set_global_assignment -name STRATIXV_CONFIGURATION_SCHEME "ACTIVE SERIAL X4"
+set_global_assignment -name ACTIVE_SERIAL_CLOCK AS_FREQ_125MHZ
+set_global_assignment -name DEVICE_INITIALIZATION_CLOCK OSC_CLK_1_125MHZ
+set_global_assignment -name ON_CHIP_BITSTREAM_DECOMPRESSION OFF
+set_global_assignment -name HPS_INITIALIZATION "HPS FIRST"
+
+#============================================================
+# Source files — ao486 scaffold
+#============================================================
+
+#============================================================
+# ao486 CPU core (MiSTer port)
+# MiSTer .v files use SystemVerilog features (single-value ranges,
+# concatenation assignment patterns) that require SV mode in Pro
+#============================================================
+set_global_assignment -name VERILOG_INPUT_VERSION SYSTEMVERILOG_2005
+set_global_assignment -name SEARCH_PATH rtl/ao486/cpu
+
+#============================================================
+# ao486 chipset (system wrapper + peripherals)
+#============================================================
+
+#============================================================
+# ao486 cache + common utilities
+#============================================================
+
+#============================================================
+# Preserve f2sdram path — prevent optimization of the ready
+# latency adapter and MPFE hard block connections
+#============================================================
+set_instance_assignment -name PRESERVE_REGISTER ON -to soc_inst|subsys_hps|agilex_hps|intel_agilex_5_soc_inst|sm_mpfe|sundancemesa_mpfe_ready_latency_adp_inst_f2sdram|* -entity retroDE_ao486
+set_instance_assignment -name PRESERVE_FANOUT_FREE_NODE ON -to soc_inst|subsys_hps|agilex_hps|intel_agilex_5_soc_inst|sm_mpfe|*f2sdram* -entity retroDE_ao486
+
+#============================================================
+# Shared platform RTL (from retroDE_splash — canonical copies)
+#============================================================
+
+#============================================================
+# IP / Platform Designer (local copies)
+#============================================================
+set_global_assignment -name IP_SEARCH_PATHS custom_ip/f2sdram_adapter/**/*
+
+#============================================================
+# Timing constraints
+#============================================================
+
+#============================================================
+# Other settings
+#============================================================
+set_global_assignment -name POST_FLOW_SCRIPT_FILE "quartus_sh:post_flow.tcl"
+set_global_assignment -name FLOW_DISABLE_ASSEMBLER OFF
+set_global_assignment -name FLOW_ENABLE_POWER_ANALYZER ON
+set_global_assignment -name LAST_QUARTUS_VERSION "26.1.0 Pro Edition"
+set_global_assignment -name POWER_APPLY_THERMAL_MARGIN ADDITIONAL
+set_global_assignment -name SEED 1
+set_global_assignment -name OPTIMIZATION_MODE "HIGH PERFORMANCE EFFORT"
+set_global_assignment -name OPTIMIZATION_TECHNIQUE SPEED
+set_global_assignment -name GLOBAL_PLACEMENT_EFFORT "MAXIMUM EFFORT"
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 100
+set_global_assignment -name PWRMGT_VOLTAGE_OUTPUT_FORMAT "LINEAR FORMAT"
+set_global_assignment -name PWRMGT_LINEAR_FORMAT_N "-12"
+set_global_assignment -name BOARD default
+
+#============================================================
+# Signal Tap — ao486 bring-up debug
+#============================================================
+set_global_assignment -name ENABLE_SIGNALTAP OFF
+set_global_assignment -name USE_SIGNALTAP_FILE retroDE_ao486_debug.stp
+set_global_assignment -name SYSTEMVERILOG_FILE retroDE_ao486.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/ao486_hps_bridge.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/ide_mgmt_cdc.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/ao486_memory_frontend.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/ao486_memory_service.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/ddram_axi_bridge.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/emif_axi_mux.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/lpddr4b_loader.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/ao486_video_source.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/video_backend.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/axi_fb_arbiter.sv
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/ao486.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/exception.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/global_regs.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/memory/memory.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/memory/memory_read.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/memory/memory_write.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/memory/avalon_mem.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/memory/tlb.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/memory/tlb_regs.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/memory/tlb_memtype.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/memory/icache.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/memory/prefetch.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/memory/prefetch_fifo.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/memory/prefetch_control.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/memory/link_dcacheread.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/memory/link_dcachewrite.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/pipeline.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/fetch.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/decode.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/decode_commands.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/decode_prefix.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/decode_ready.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/decode_regs.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/read.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/read_commands.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/read_effective_address.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/read_segment.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/read_debug.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/read_mutex.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/execute.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/execute_commands.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/execute_divide.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/execute_multiply.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/execute_offset.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/execute_shift.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/write.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/write_commands.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/write_register.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/write_stack.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/write_string.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/write_debug.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/microcode.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/microcode_commands.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cpu/pipeline/condition.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/system.v
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/cpu_speed_ctrl.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../retroDE_splash/rtl/platform/glitchless_clkmux.sv
+set_global_assignment -name IP_FILE ip/cpu_clk_pll/cpu_clk_pll.ip
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/iobus.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/dma.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/pic.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/pit.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/pit_counter.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/ps2.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/floppy.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/ide.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/joystick.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/rtc.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/vga.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/vga_dispi.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/cdda.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/sound/sound.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/sound/sound_dsp.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/sound/opl3/afifo.v
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/opl3_pkg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/opl3.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/host_if.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/channels.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/control_operators.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/operator.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/calc_phase_inc.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/calc_rhythm_phase.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/phase_generator.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/envelope_generator.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/calc_envelope_shift.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/ksl_add_rom.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/opl3_log_sine_lut.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/opl3_exp_lut.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/tremolo.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/vibrato.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/dac_prep.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/timers.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/timer.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/clk_div.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/edge_detector.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/leds.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/pipeline_sr.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/reset_sync.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/trick_sw_detection.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/mem_multi_bank.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/mem_multi_bank_reset.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/mem_simple_dual_port.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/opl3/mem_simple_dual_port_async_read.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/soc/sound/saa1099.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/common/cdc_vector_handshake_continuous.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ao486/common/synchronizer.sv
+set_global_assignment -name VERILOG_FILE rtl/ao486/soc/uart/uart.v
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_uart_16550.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_baud_rate_gen.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_uart_Tx_8bit.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_uart_Rx_8bit.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_fifo_async16_rcsr_wf.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_fifo_async_sr.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_register_ce.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_shift_reg_se_sl.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_shift_reg_PL_sl.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_edge_det.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_edge_det_XCD.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_jkff.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_counter_down_ce_ld.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_counter_down_ce_ld_tc.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_counter_integer_down.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_DECODE_3to8.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_binary2gray.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_gray2binary.vhd
+set_global_assignment -name VHDL_FILE rtl/ao486/soc/uart/gh_parity_gen_Serial.vhd
+set_global_assignment -name VERILOG_FILE rtl/ao486/cache/l2_cache.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cache/l1_icache.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/cache/mlab_dpram.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/common/simple_ram.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/common/simple_rom.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/common/simple_single_rom.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/common/dpram.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/common/dpram_difclk.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/common/simple_fifo.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/common/simple_fifo_mlab.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/common/ps2_device.v
+set_global_assignment -name VERILOG_FILE rtl/ao486/common/simple_mult.v
+set_global_assignment -name SYSTEMVERILOG_FILE ../retroDE_splash/rtl/platform/video_timing.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../retroDE_splash/rtl/platform/i2s_tx.sv
+set_global_assignment -name VERILOG_FILE ../retroDE_splash/rtl/platform/I2C_HDMI_Config.v
+set_global_assignment -name VERILOG_FILE ../retroDE_splash/rtl/platform/I2C_Controller.v
+set_global_assignment -name SYSTEMVERILOG_FILE ../retroDE_splash/rtl/platform/osd_overlay.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../retroDE_splash/rtl/platform/osd_menu_fsm.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../retroDE_splash/rtl/platform/osd_font_rom.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../retroDE_splash/rtl/platform/ds2_controller.sv
+set_global_assignment -name VERILOG_FILE ../retroDE_splash/rtl/platform/debounce.v
+set_global_assignment -name IP_FILE ../retroDE_splash/ip/sys_pll.ip
+set_global_assignment -name IP_FILE ../retroDE_splash/ip/audio_pll.ip
+set_global_assignment -name IP_FILE ip/ao486_pll/ao486_pll.ip
+set_global_assignment -name QSYS_FILE ip/emif_lpddr4b/EMIF_Qsys.qsys
+set_global_assignment -name IP_FILE ip/emif_lpddr4b/ip/EMIF_Qsys/EMIF_Qsys_clock_bridge_0.ip
+set_global_assignment -name IP_FILE ip/emif_lpddr4b/ip/EMIF_Qsys/EMIF_Qsys_emif_ddr4a_0.ip
+set_global_assignment -name IP_FILE ip/emif_lpddr4b/ip/EMIF_Qsys/EMIF_Qsys_iopll_0.ip
+set_global_assignment -name IP_FILE ip/emif_lpddr4b/ip/EMIF_Qsys/EMIF_Qsys_reset_in.ip
+set_global_assignment -name IP_FILE ip/qsys_top/clk_100.ip
+set_global_assignment -name IP_FILE ip/qsys_top/rst_in.ip
+set_global_assignment -name IP_FILE ip/qsys_top/user_rst_clkgate_0.ip
+set_global_assignment -name IP_FILE hps_subsys/ip/hps_subsys/agilex_hps.ip
+set_global_assignment -name IP_FILE hps_subsys/ip/qsys_top/emif_io96b_hps.ip
+set_global_assignment -name IP_FILE peripheral_subsys/ip/peripheral_subsys/sysid.ip
+set_global_assignment -name IP_FILE peripheral_subsys/ip/peripheral_subsys/led_pio.ip
+set_global_assignment -name IP_FILE peripheral_subsys/ip/peripheral_subsys/button_pio.ip
+set_global_assignment -name IP_FILE peripheral_subsys/ip/peripheral_subsys/dipsw_pio.ip
+set_global_assignment -name IP_FILE peripheral_subsys/ip/peripheral_subsys/pb_cpu_0.ip
+set_global_assignment -name IP_FILE peripheral_subsys/ip/peripheral_subsys/periph_clk.ip
+set_global_assignment -name IP_FILE peripheral_subsys/ip/peripheral_subsys/periph_rst_in.ip
+set_global_assignment -name QSYS_FILE qsys_top.qsys
+set_global_assignment -name QSYS_FILE hps_subsys/hps_subsys.qsys
+set_global_assignment -name QSYS_FILE peripheral_subsys/peripheral_subsys.qsys
+
+#============================================================
+# DS2 Wired Controller (GPIO 0 header, JP1)
+# Shared pinout with retroDE_a2600 and retroDE_nes — identical hardware connector.
+#============================================================
+set_location_assignment PIN_H16 -to GPIO_0_DS2_CLK
+set_location_assignment PIN_Y1  -to GPIO_0_DS2_CMD
+set_location_assignment PIN_C2  -to GPIO_0_DS2_DATA
+set_location_assignment PIN_P1  -to GPIO_0_DS2_ATTN
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to GPIO_0_DS2_CLK  -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to GPIO_0_DS2_CMD  -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to GPIO_0_DS2_DATA -entity retroDE_ao486
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to GPIO_0_DS2_ATTN -entity retroDE_ao486
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON    -to GPIO_0_DS2_DATA -entity retroDE_ao486
+
+set_global_assignment -name SDC_FILE retroDE_ao486.sdc

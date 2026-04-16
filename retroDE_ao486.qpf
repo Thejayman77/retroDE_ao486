@@ -1,0 +1,6 @@
+QUARTUS_VERSION = "25.3"
+DATE = "12:45:00  March 13, 2026"
+
+# Revisions
+
+PROJECT_REVISION = "retroDE_ao486"

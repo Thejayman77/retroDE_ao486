@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<simPackage>
+ <file
+   path="altera_iopll_2110/sim/ao486_pll_altera_iopll_2110_wuwr4ua.vo"
+   type="VERILOG"
+   library="altera_iopll_2110" />
+ <file
+   path="sim/ao486_pll.v"
+   type="VERILOG"
+   library="ao486_pll"
+   hasInlineConfiguration="true" />
+ <topLevel name="ao486_pll.ao486_pll" />
+ <deviceFamily name="agilex5" />
+ <device name="A5EB013BB23BE4SCS" />
+</simPackage>
